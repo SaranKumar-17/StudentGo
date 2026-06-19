@@ -1,0 +1,6 @@
+{
+  "name": "Student Travel AI Planner",
+  "description": "An intelligent AI travel assistant that generates highly personalized, budget-aware day-by-day itineraries for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
